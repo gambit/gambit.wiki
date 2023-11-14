@@ -105,6 +105,8 @@ archive](http://mailman.iro.umontreal.ca/pipermail/gambit-list) covers
 many topics at depth. You can make Google search queries limited to the
 mailing list by clicking "advanced settings" on www.google.com.
 
+[How to Search the Wiki](https://github.com/gambit/gambit/wiki/Github-Wiki-Quirks#how-to-search)
+
 [Dumping Grounds](Dumping%20Grounds.md)
 
 [Compiling Gambit software for different target
