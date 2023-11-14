@@ -333,3 +333,18 @@ whole-heap scanner or dumper. There is something like this but not
 refined enough for use for this purpose as far as I know. If you get
 into doing anything like that, please share it on the mailing list and
 here\!
+
+## Compilation
+
+### Observing C compilation and linking
+
+By default, `gsc`'s C backend hides detailed interaction with the target C compiler.
+
+When it is set to a nonempty value, the `GAMBUILD_VERBOSE` environment variable increases the verbosity of the gsc interacting with the target C compiler.
+
+The file `PREFIX/bin/gambuild-C` is the only interpreter of `GAMBUILD_VERBOSE`.  It is a shell script customized by `./configure`.  Similar files exist for other backends.
+
+To understand with full verbosity all the interactions between `gsc` and `gambuild-C`, add the following lines to the beginning of `PREFIX/bin/gambuild-C`:
+
+    echo gsc_to_gambuild_argv="$@"
+    env | grep ^BUILD_OBJ_META_INFO_FILE_PARAM\\\|^BUILD_OBJ_INPUT_FILENAMES_PARAM\\\|^GAMBITDIR_INCLUDE\\\|^BUILD_OBJ_OUTPUT_FILENAME_PARAM\\\|^GAMBITDIR_LIB
