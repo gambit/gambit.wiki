@@ -1,7 +1,7 @@
 ## Gambit benchmarks
 
 Marc Feeley has put together a collection of benchmarks, called the
-[Gambit benchmarks](Gambit%20benchmarks.md). The performance of
+[Gambit benchmarks](https://github.com/gambit/gambit/wiki/Gambit-benchmarks). The performance of
 Gambit is compared to a number of other Scheme implementations on that
 page.
 
