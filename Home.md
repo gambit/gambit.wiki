@@ -1,9 +1,8 @@
 This wiki is intended for users of the Gambit Scheme system.  It is a
 place where various resources are collected and where users can
 exchange information related to Gambit. The information found here may
-be incomplete, outdated, or incorrect. The old wiki site, which is now
-deprecated and read-only, can be found
-[here](http://gambitscheme.org/wiki/index.php/Main_Page).  Some links
+be incomplete, outdated, or incorrect. The [old wiki site](http://gambitscheme.org/wiki/index.php/Main_Page) is now
+deprecated and read-only.  Some links
 in the new wiki still point to the old one. Feel free to update things
 and contribute new material.
 
@@ -68,11 +67,11 @@ The main features of Gambit-C are:
 
 ### Source repository
 
-The Gambit repository is hosted on github [here](https://github.com/gambit/gambit).
+The Gambit repository is [hosted on GitHub](https://github.com/gambit/gambit).
 
 ### Reporting bugs
 
-Please use the [issue tracker on github](https://github.com/gambit/gambit/issues).
+Please use the [issue tracker on GitHub](https://github.com/gambit/gambit/issues).
 
 ### Presentations and research papers on Gambit
 
@@ -99,8 +98,7 @@ Please use the [issue tracker on github](https://github.com/gambit/gambit/issues
   from the 2020 European Lisp Symposium.
 
 * The presentations from the 2019 Gambit@30 event were recorded and
-  the slides and videos are available
-  [here](https://github.com/gambit/gambit-at-30).
+  the [slides and videos](https://github.com/gambit/gambit-at-30) are available.
 
 ### Gambit web page
 
